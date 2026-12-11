@@ -15,7 +15,7 @@ import {
 } from 'three'
 import cardBack from './assets/back.webp'
 import meiganImg from './assets/meigan.webp'
-import omniImg from './assets/omni.webp'
+import mevvImg from './assets/mevv.png'
 import fontimizeImg from './assets/fontimize.png'
 import kirbyImg from './assets/kirby.webp'
 
@@ -130,11 +130,11 @@ const projects: Project[] = [
     link: 'https://github.com/ryan1337c/meigan',
   },
   {
-    title: 'Omni',
+    title: 'Mevv',
     type: 'Web Application',
     year: '2025-2026',
     color: '#6f9fbe',
-    img: omniImg,
+    img: mevvImg,
     mediaFit: 'contain',
     mediaZoom: 1.18,
     summary: 'Next.js (TypeScript) · Tailwind · Supabase · OpenAI/Claude/DeepSeek integrations',
@@ -144,7 +144,7 @@ const projects: Project[] = [
     attackText: 'Generate images, quizzes, and flashcards; tailor resumes; and analyze uploaded documents via model APIs to produce polished assets and structured outputs',
     weakness: 'External API keys (OpenAI/DeepSeek); cost & latency risk',
     resistance: 'Model-agnostic routing; Supabase-backed persistence',
-    link: 'https://github.com/ryan1337c/omni',
+    link: 'https://github.com/ryan1337c/mevv',
   },
   {
     title: 'Fontimize',
